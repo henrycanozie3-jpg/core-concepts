@@ -19,6 +19,7 @@ function App() {
   return (
     <>
     <Alert> Your Changes are going to be saved!</Alert>
+    <Alert type="error"> Your Changes are going to be saved!</Alert>
     <TodoList />
     <NameList />
     <ProductList />
