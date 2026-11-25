@@ -12,11 +12,13 @@ import { ProductList } from './ProjectList';
 import { NameList } from './NameList';
 import './App.css'
 import { TodoList } from './TodoList';
+import { Alert } from './Alert';
 
 function App() {
 
   return (
     <>
+    <Alert> Your Changes are going to be saved!</Alert>
     <TodoList />
     <NameList />
     <ProductList />
