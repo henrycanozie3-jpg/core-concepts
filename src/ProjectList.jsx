@@ -15,7 +15,17 @@ export const ProductList = () => {
          price: 499,  
         }
     ]
+
+    const productElements =  products.filter( (product) => {return product.price > 500 }).map( (product) => {
+        return (
+            <div key={product.id}> <h3>{product.name} </h3>
+             <p> Price: ${product.price} </p>
+             </div>
+        );
+    } )
     return (
-     <div> Product list </div>
-    )
-};
+     <div><h2> Our product </h2> 
+{productElements}
+     </div>
+     );
+   };

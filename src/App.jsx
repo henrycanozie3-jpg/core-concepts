@@ -8,12 +8,18 @@ import { Product } from './Product';
 import { Greeting } from './Greeting';
 import { CardWrapper } from './CardWrapper';
 import { UserDetails } from './UserDetails';
+import { ProductList } from './ProjectList';
+import { NameList } from './NameList';
 import './App.css'
+import { TodoList } from './TodoList';
 
 function App() {
 
   return (
     <>
+    <TodoList />
+    <NameList />
+    <ProductList />
     <UserDetails name="Bruce Wayne" isOnline={true} isPrenium={true} isNewUser={true} role="admin" />
     <UserDetails name="Clark Kent" isOnline={true} hideOffline={true} role="vip" />
     <CardWrapper title=" User Profile">

@@ -5,7 +5,7 @@ export const  StyleForm = () => {
     <input type="text" id="username" class="form-input" />
     <br />
     <label htmlFor="email">Email</label>
-     <input type="email" id="email" class="form-input" tabIndex= "1" />
+     <input type="email" id="email" className="form-input" tabIndex= "1" />
     <br />
     </form> )
 
