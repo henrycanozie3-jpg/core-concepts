@@ -13,14 +13,17 @@ import { NameList } from './NameList';
 import './App.css'
 import { TodoList } from './TodoList';
 import { Alert } from './Alert';
-
+import { NewButton } from './NewButton';
+import { CustomerButton } from './CustomerButton';
 
 function App() {
 
   return (
     <>
+    <CustomerButton />
     <Alert> Your Changes are going to be saved!</Alert>
     <Alert type="error"> Your Changes are going to be saved!</Alert>
+    <NewButton />
     <TodoList />
     <NameList />
     <ProductList />
