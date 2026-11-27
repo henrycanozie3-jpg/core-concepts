@@ -14,7 +14,7 @@ import './App.css'
 import { TodoList } from './TodoList';
 import { Alert } from './Alert';
 import { NewButton } from './NewButton';
-import { CustomerButton } from './CustomerButton';
+import { CustomerButton } from './CustomButton';
 
 function App() {
 
