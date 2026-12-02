@@ -15,11 +15,15 @@ import { TodoList } from './TodoList';
 import { Alert } from './Alert';
 import { NewButton } from './NewButton';
 import { CustomButton } from './CustomButton';
+import { Contact } from './Contact';
+import { Newsletter } from './Newsletter';
 
 function App() {
 
   return (
     <>
+    <Contact />
+    <Newsletter />
     <CustomButton />
     <Alert> Your Changes are going to be saved!</Alert>
     <Alert type="error"> Your Changes are going to be saved!</Alert>
