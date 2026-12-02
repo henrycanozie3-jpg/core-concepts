@@ -5,5 +5,5 @@ import { ActionButton } from "./ActionButton";
             <h2>Contact Us</h2>
             <ActionButton text = "Send Message" />
         </div>
-    )
- }
+    );
+ };
